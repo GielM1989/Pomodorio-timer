@@ -44,7 +44,7 @@ function Timer({ onSessieKlaar }) {
 
     // Wacht even tot de piep klaar is, dan pas de stem
     if (modus === 'werk') {
-      setTimeout(() => spreekTekst('Giel, je hebt nu pauze. Laat je telefoon liggen en rust uit met een kop koffie.'), 900);
+      setTimeout(() => spreekTekst('Giel, je hebt nu pauze. Leg je telefoon weg en rust uit met een kop koffie.'), 900);
     } else {
       setTimeout(() => spreekTekst('Giel, pauze voorbij. Tijd om weer te focussen!'), 900);
     }
@@ -245,7 +245,7 @@ function Timer({ onSessieKlaar }) {
 
       <p className="modus-tekst">
         {modus === 'werk'
-          ? '⚡ Focustijd — zet je telefoon weg!'
+          ? '⚡ Focustijd — leg je telefoon weg!'
           : '☕ Pauzetijd — even stretchen'}
       </p>
     </div>
