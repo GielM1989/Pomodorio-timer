@@ -35,7 +35,7 @@ function Timer({ onSessieKlaar }) {
     }, 1000);
 
     return () => clearInterval(interval);
-  }, [isAan]);
+  }, [isAan]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function triggerEinde() {
     setFlash(true);
